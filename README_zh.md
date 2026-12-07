@@ -21,10 +21,10 @@
 
 | 分支 | 内容 | 用途 |
 |---|---|---|
-| `lyq-main` | lyq1996 refactor tip（基线 `fe6378c2e2`，2026-12-06） | **主开发线**（实机 lyq U-Boot 直刷标准 sysupgrade.itb） |
-| `main` | LeoooChen main @`570a1f22` | 参考线（框架历史留档） |
-| `fttr` | LeoooChen fttr-rewrite @`b1009e80` | miniolt/P6 研究吸收源 |
-| `longboard` | main + 长板 cherry-pick（GSTO/XTX NAND、BBT 修复、omcproxy 双 VLAN） | 已入库特性存档（NAND/组播同源项 lyq 已含） |
+| `main` | lyq1996 refactor tip（基线 `fe6378c2e2`，2026-12-06） | **主开发线**（实机 lyq U-Boot 直刷标准 sysupgrade.itb） |
+| `leooo-main` | LeoooChen main @`570a1f22` | 参考线（框架历史留档） |
+| `leooo-fttr` | LeoooChen fttr-rewrite @`b1009e80` | miniolt/P6 研究吸收源 |
+| `leooo-longboard` | main + 长板 cherry-pick（GSTO/XTX NAND、BBT 修复、omcproxy 双 VLAN） | 已入库特性存档（NAND/组播同源项 lyq 已含） |
 | `lyq/*`（remote refs） | refactor / fix-and-cleanup / board/tianyi-tyfza1-4ge-asic | 上游跟踪 |
 
 三端同步：本地开发树 ↔ GitHub `LotusBush/openwrt-rtl9617c` ↔ Gitea `jieme/openwrt-rtl9617c`。

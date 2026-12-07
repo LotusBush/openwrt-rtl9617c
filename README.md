@@ -21,10 +21,10 @@ Ecosystem overview (Chinese): Enshan thread [8500456](https://www.right.com.cn/f
 
 | Branch | Content | Purpose |
 |---|---|---|
-| `lyq-main` | lyq refactor tip (baseline `fe6378c2e2`, 2026-12-06) | **Main development line** (device runs lyq U-Boot, standard sysupgrade.itb) |
-| `main` | LeoooChen main @`570a1f22` | reference line |
-| `fttr` | LeoooChen fttr-rewrite @`b1009e80` | miniolt/P6 research source |
-| `longboard` | main + cherry-picks (GSTO/XTX NAND, BBT fix, omcproxy dual-VLAN) | archived features (NAND/multicast equivalents already upstream in lyq tree) |
+| `main` | lyq refactor tip (baseline `fe6378c2e2`, 2026-12-06) | **Main development line** (device runs lyq U-Boot, standard sysupgrade.itb) |
+| `leooo-main` | LeoooChen main @`570a1f22` | reference line |
+| `leooo-fttr` | LeoooChen fttr-rewrite @`b1009e80` | miniolt/P6 research source |
+| `leooo-longboard` | main + cherry-picks (GSTO/XTX NAND, BBT fix, omcproxy dual-VLAN) | archived features (NAND/multicast equivalents already upstream in lyq tree) |
 | `lyq/*` remote refs | refactor / fix-and-cleanup / board/tianyi-tyfza1-4ge-asic | upstream tracking |
 
 Mirrored three ways: local tree ↔ GitHub `LotusBush/openwrt-rtl9617c` ↔ Gitea `jieme/openwrt-rtl9617c`.
