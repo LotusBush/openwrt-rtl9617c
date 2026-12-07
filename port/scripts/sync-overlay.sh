@@ -19,6 +19,12 @@ mkdir -p "$TREE/package/tyfza1-pon-control"
 rsync -a --delete "$PORT/packages/tyfza1-pon-control/" "$TREE/package/tyfza1-pon-control/"
 mkdir -p "$TREE/package/tyfza1-storage"
 rsync -a --delete "$PORT/packages/tyfza1-storage/" "$TREE/package/tyfza1-storage/"
+
+# omcproxy dual-VLAN igmp_uplink + WRONGVIF recovery fork (upstream base + 010 patch),
+# longboard import from lyq1996 rtl9617c-openwrt (ef47f00d46).
+if [ -d "$TREE/feeds/packages/net/omcproxy" ]; then
+    rsync -a "$PORT/packages/omcproxy/" "$TREE/feeds/packages/net/omcproxy/"
+fi
 cp "$PORT/host-patches/211-dnsmasq-ubus-lifetime.patch" \
     "$TREE/package/network/services/dnsmasq/patches/211-dnsmasq-ubus-lifetime.patch"
 # hostapd patches apply to its unpacked source, not the OpenWrt tree root.

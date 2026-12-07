@@ -37,6 +37,9 @@ define Device/tianyi_tyfza1
 	kmod-gpio-button-hotplug kmod-usb3 kmod-usb-storage kmod-usb-storage-uas \
 	kmod-usb-ledtrig-usbport kmod-tyfza1-usb-led block-mount kmod-fs-vfat kmod-fs-exfat \
 	kmod-fs-ntfs3 kmod-fs-ext4 kmod-nls-utf8 kmod-nls-cp437 kmod-nls-iso8859-1
+	omcproxy \
+	kmod-inet-diag kmod-netlink-diag kmod-nft-tproxy kmod-nft-socket kmod-tun \
+	kmod-nft-compat kmod-ipt-core kmod-ipt-nat kmod-ipt-extra kmod-ipt-tproxy kmod-ipt-ipset
   KERNEL := kernel-bin | tyfza1-ubi-fit
   KERNEL_INITRAMFS := kernel-bin
   KERNEL_SUFFIX := -kernel.itb
