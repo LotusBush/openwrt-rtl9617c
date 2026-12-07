@@ -291,8 +291,9 @@ static void rtl_ni_mac_link_up(struct phylink_config *config,
 	struct rtl9617c_ni *ni = port->ni;
 
 	if (rtl_ni_is_ge(port->id)) {
+		/* Port4's SGMII PCS requires GMII even at 10/100 Mbps. */
 		rtl_ni_rmw(ni, RTL_NI_PORT_STATIC(port->id), PORT_STATIC_SPEED,
-			   speed >= SPEED_1000 ? 0 : 1);
+			   port->id == 4 || speed >= SPEED_1000 ? 0 : 1);
 		rtl_ni_rmw(ni, RTL_NI_PORT_GLB(port->id),
 			   PORT_GLB_10M | PORT_GLB_HALF,
 			   (speed == SPEED_10 ? PORT_GLB_10M : 0) |
