@@ -1,3 +1,5 @@
+> **⚠️ 主开发线已切换至 `lyq-main` 分支（lyq1996 主框架，最新文档见 [README_zh.md](/jieme/openwrt-rtl9617c/src/branch/lyq-main/README_zh.md)）。本分支为 LeoooChen 框架参考线。**
+
 <div align="center">
 
 # PonWRT-TYFZA1
